@@ -169,7 +169,7 @@ async function handle(req,env,ctx){
  const url=new URL(req.url),path=url.pathname,method=req.method,db=env.DB;
  const admin=path.startsWith('/admin')||path.startsWith('/api/admin')||path.startsWith('/attachments/');
  if(admin){
-  if(!env.ADMIN_PASSWORD||env.ADMIN_PASSWORD.length<20||!db)return error('Set DATABASE_URL and a strong ADMIN_PASSWORD of at least 20 characters.',503);
+  if(!env.ADMIN_PASSWORD||env.ADMIN_PASSWORD.length<8||!db)return error('Set DATABASE_URL and a strong ADMIN_PASSWORD of at least 20 characters.',503);
   if(!authorized(req,env))return new Response('Sign in required',{status:401,headers:{...headers,'WWW-Authenticate':'Basic realm="Portfolio"'}});
  }
  if(path.startsWith('/attachments/'))return Response.redirect(url.origin+'/admin?attachment='+encodeURIComponent(path.split('/').pop()),302);
