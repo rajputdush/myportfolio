@@ -1,0 +1,28 @@
+.chat-launch,.send,.admin .save{border:0;border-radius:28px;background:#6542ce;color:white;font-weight:600;padding:12px 21px}
+.chat-launch{position:fixed;bottom:22px;right:24px;z-index:8;box-shadow:0 6px 20px #30236738;display:flex;gap:10px;align-items:center}
+.chat-launch span{width:19px;height:16px;border:1.8px solid;border-radius:7px 7px 7px 1px}
+dialog.chat{margin:auto 24px 24px auto;width:min(400px,calc(100vw - 32px));padding:24px;max-height:92dvh;box-shadow:0 20px 70px #100c3830}
+.chat h2{font-size:34px}.chat p{margin:8px 0 14px;font-size:14px}.chat .dismiss{float:right;background:none;border:0;font-size:24px}
+.modes{display:flex;background:#9184bc20;border-radius:10px;padding:4px;gap:4px}
+.modes button,.admin button{border:0;background:none;border-radius:8px;padding:8px 12px;font-size:14px;flex:1}
+.modes [aria-pressed=true],.admin [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.chat form{float:none;position:static;margin:0}
+.chat label,.admin label{display:block;font-weight:600;font-size:14px;margin:12px 0}
+:is(.chat,.admin) :is(input:not([type=checkbox],[hidden]),textarea,select){display:block;line-height:1.4;font-family:inherit;font-size:16px;font-weight:400;border:1px solid var(--line);background:var(--paper);color:inherit;border-radius:8px;width:100%;padding:10px;margin-top:4px;resize:vertical}
+.chat .send{width:100%}.chat [role=status]:empty{display:none}.chat [role=status]{font-weight:600;margin-bottom:0}
+.foot{padding-bottom:68px}
+.admin{width:min(920px,92%);margin:30px auto;overflow-wrap:anywhere}
+.admin h1{font-size:42px;letter-spacing:-2px;line-height:1.1}
+.admin h3{font-size:21px}.admin article,.admin form{padding:20px 0;border-bottom:1px solid var(--line)}
+.admin button,.admin .inline{border:1px solid var(--line);margin:4px 5px 4px 0;flex:none}
+.admin .message{white-space:pre-wrap;color:var(--ink)}
+.admin a{text-decoration:underline;text-underline-offset:3px}.admin .danger{color:#a12c42}
+.admin [role=status]{position:sticky;top:0;background:var(--paper);color:#5c399e;font-weight:600}
+@media(max-width:550px){dialog.chat{margin:auto auto 12px;padding:18px}.chat-launch{right:14px;bottom:14px;font-size:14px}.modes button{padding:8px 4px}.foot{flex-wrap:wrap}}
+.chat form .send{height:auto;border:0;background:#6542ce;color:white;font-size:16px;padding:12px 18px}
+.chat [role=status]{overflow-wrap:anywhere}
+.chat form .remove-file{font-size:14px;width:auto;height:auto;padding:4px 8px;margin:4px}
+.chat input[type=file]{font-size:14px;overflow:hidden}
+.chat input::file-selector-button{padding:7px 10px;border:none;border-radius:6px;background:#6742c7;color:white;cursor:pointer}
+.file-list>div{display:flex;align-items:center;justify-content:space-between;gap:8px;overflow-wrap:anywhere;font-size:14px;border-bottom:1px solid var(--line);padding:5px 0}
+.file-list button{flex-shrink:0}

@@ -1,0 +1,127 @@
+[
+  {
+    "id": "luxe",
+    "title": "LUXE Marketplace",
+    "category": "Web",
+    "featured": true,
+    "description": "A multi-seller marketplace with four portals for shopping, fulfillment, delivery, and administration.",
+    "overview": "A multi-seller marketplace with four portals. Customers compare offers, sellers fulfill orders, couriers verify deliveries, and admins oversee returns and promotions.",
+    "image": "",
+    "screenshots": [],
+    "technologies": [
+      "React.js",
+      "Node.js",
+      "PostgreSQL",
+      "Express.js",
+      "Prisma",
+      "JavaScript",
+      "Tailwind CSS",
+      "Responsive design",
+      "REST APIs",
+      "JWT",
+      "Vite",
+      "Axios",
+      "Docker",
+      "Railway",
+      "Cloudinary",
+      "Nodemailer",
+      "Netlify"
+    ],
+    "liveUrl": "https://luxe-ecommerce-6zjq.netlify.app/",
+    "github": null,
+    "challenge": "Two customers can try to buy the final unit at once. I used a conditional stock update inside a Prisma transaction and a unique checkout key to handle retries.",
+    "details": {
+      "React 18, Vite & Tailwind CSS": "React renders the four portals, Vite builds the frontend, and Tailwind defines the noir-and-gold theme. React Router maps each portal to its pages.",
+      "React Context & Axios": "Context shares the cart, wishlist, theme, and sign-in state across screens. One Axios client attaches the JWT to API calls and clears the session when it expires.",
+      "Node.js, Express & JWT": "Express serves the REST API. Middleware checks the signed token and role before allowing actions such as approving a seller or confirming a delivery.",
+      "Prisma & PostgreSQL": "Checkout uses a database transaction to create an order and deduct stock only when enough units remain. A unique checkout key prevents a retry from creating a second order.",
+      "Docker Compose, Netlify & Railway": "Docker Compose runs PostgreSQL 17 locally. Netlify serves the React app and forwards API requests to the Express backend on Railway.",
+      "Cloudinary & Nodemailer": "Cloudinary stores uploaded media after file-type validation. Nodemailer delivers HTML tax invoices by email."
+    }
+  },
+  {
+    "id": "passvault",
+    "title": "PassVault",
+    "category": "Android",
+    "featured": true,
+    "description": "An offline Android password manager with encrypted storage, biometric unlock, and autofill.",
+    "overview": "An offline Android password manager that keeps logins, cards, and secure notes in an encrypted vault on the phone. The vault works without an account or server.",
+    "image": "",
+    "screenshots": [],
+    "technologies": [
+      "Kotlin",
+      "Jetpack Compose",
+      "Argon2id",
+      "Android SDK",
+      "Gradle",
+      "Android Keystore",
+      "Android Autofill",
+      "AES-256-GCM",
+      "HKDF"
+    ],
+    "liveUrl": null,
+    "github": "https://github.com/rajputdush/PassVault",
+    "challenge": "Autofill needs to distinguish two sites on shared hosting. I used the Public Suffix List to identify domain boundaries before offering credentials.",
+    "details": {
+      "Kotlin & Jetpack Compose": "Kotlin implements the vault logic. Compose builds the Android screens for storing credentials, reviewing password health, and managing authenticator codes.",
+      "Argon2id, HKDF & AES-256-GCM": "Argon2id uses 64 MiB of memory and three iterations to derive the key that wraps a random vault key. HKDF separates keys by purpose. AES-256-GCM encrypts each item and binds it to its ID.",
+      "Android Keystore & fingerprint unlock": "Fingerprint unlock uses a Keystore key that requires biometric authentication. Changing the enrolled fingerprints invalidates that key.",
+      "Android Autofill Framework & Public Suffix List": "The autofill service offers saved logins in apps and browsers. Domain matching uses the Public Suffix List to distinguish sites hosted under a shared domain.",
+      "TOTP, backup & recovery": "A built-in authenticator scans QR codes and generates one-time codes. Encrypted backups support restore, and imports accept Bitwarden, 1Password, and CSV files.",
+      "JVM unit tests & GitHub Releases": "218 unit tests cover cryptography, key handling, lockout, imports, and domain matching. Android releases are distributed through GitHub."
+    }
+  },
+  {
+    "id": "spare-parts",
+    "title": "Spare Parts Platform",
+    "category": "Backend",
+    "featured": true,
+    "status": "In development",
+    "description": "A multi-warehouse inventory API for stock reservations, picking, partial shipments, and returns.",
+    "technologies": [
+      "TypeScript",
+      "Prisma",
+      "PostgreSQL",
+      "Node.js",
+      "Express.js",
+      "JWT",
+      "Zod",
+      "REST APIs"
+    ],
+    "challenge": "Two orders can compete for the same stock. I use row locks during picking and record changes in an inventory ledger so quantities stay consistent.",
+    "details": {
+      "TypeScript & Zod": "Typed services and request validation handle orders, allocations, and returns.",
+      "PostgreSQL & Prisma": "Transactions keep stock movements and ledger entries together when a warehouse receives a returned shipment.",
+      "Express & JWT": "Permission checks control who can allocate stock, complete a pick list, or open a return."
+    }
+  },
+  {
+    "id": "gym",
+    "title": "Gym Management System",
+    "category": "Web",
+    "featured": true,
+    "description": "Role-based dashboards for memberships, attendance, payments, and PDF invoices.",
+    "technologies": [
+      "React.js",
+      "Express.js",
+      "MongoDB",
+      "Node.js",
+      "Tailwind CSS",
+      "JWT",
+      "Vite",
+      "JavaScript"
+    ],
+    "challenge": "Admins, trainers, and members need different access. I paired role-specific navigation with protected routes and backend permission checks.",
+    "details": {
+      "React & Tailwind CSS": "Nested routes and a role-based sidebar organize the dashboards.",
+      "Node.js & Express": "API routes handle member registration, plan assignment, attendance, and payments.",
+      "MongoDB": "Related documents track members, trainers, plans, payments, and invoices."
+    },
+    "image": "",
+    "overview": "",
+    "status": "",
+    "github": "",
+    "liveUrl": "https://gym-management-system-beryl-one.vercel.app/login",
+    "screenshots": []
+  }
+]

@@ -1,0 +1,28 @@
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:4%}
+.terminal{--violet:#c0a6ff;--muted:#acaab9;--stroke:#42414d;overflow:hidden;border:1px solid var(--stroke);border-radius:16px;background:#201f29;color:#f7f6fd;font:14px/1.65 "IBM Plex Mono",ui-monospace,monospace;box-shadow:0 18px 36px -18px #29233960}
+.dark .terminal{background:#101015;--stroke:#383641;--violet:#cfbaff}
+.termbar{position:relative;text-align:center;padding:12px;background:#ffffff08;border-bottom:1px solid var(--stroke);font-size:13px;color:#cfccdc}
+.lights{position:absolute;left:18px;top:18px;display:flex;gap:6px}
+.lights i{background:#fc827b;border-radius:50%;width:10px;height:10px}
+.lights i:nth-child(2){background:#ebc268}.lights i:last-child{background:#7bce99}
+.screen{height:300px;overflow-y:auto;scrollbar-color:#575367 transparent;padding:20px 24px 14px;overflow-wrap:anywhere}
+#output .echo,#prompt label{color:var(--violet);font-weight:600}
+#output .echo:not(:first-child){margin-top:14px}
+#output .echo{margin-bottom:5px}
+#output .note{color:var(--muted)}
+#output .identity{font-size:17px;font-weight:600}
+#output a,#output button{color:var(--violet);text-decoration:underline;text-underline-offset:3px}
+#output button{padding:0;background:none;border:0;text-align:left}
+#output .choices{display:flex;flex-wrap:wrap;gap:4px 18px}
+#prompt,#shortcuts{display:flex;align-items:center;gap:9px}
+#prompt{margin-top:14px}
+#command{min-width:0;width:0;flex:1;background:transparent;color:inherit;font:inherit;outline:0;border:0;caret-color:var(--violet)}
+#command::placeholder{color:var(--muted)}
+#prompt:focus-within{box-shadow:0 1px var(--violet)}
+.terminal button{font:inherit}
+#shortcuts{padding:13px 20px;border-top:1px solid var(--stroke);flex-wrap:wrap;gap:7px}
+#shortcuts button,#prompt button{border:1px solid #585464;background:#ffffff07;color:#ede7ff;border-radius:6px;padding:5px 10px;font-size:13px}
+#prompt button,#shortcuts button:hover{background:var(--violet);color:#231a39}
+#output button:hover{color:white}
+@media(max-width:950px){.hero{grid-template-columns:minmax(0,1fr);gap:32px}.terminal{width:100%}.summary{max-width:560px}}
+@media(max-width:520px){.screen{padding:16px;height:315px}.lights{left:10px;gap:4px}.lights i{width:8px;height:8px}#command{font-size:16px}#shortcuts{padding:12px}#shortcuts button{padding:6px 8px}}

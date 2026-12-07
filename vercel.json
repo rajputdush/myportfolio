@@ -1,0 +1,16 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "public",
+  "functions": {
+    "api/portfolio.js": {
+      "includeFiles": "{frontend,admin,server}/**/*"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/:route*",
+      "destination": "/api/portfolio?route=:route*"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "groups": {
+    "Core stack (MERN)": [
+      "MongoDB",
+      "Express.js",
+      "React.js",
+      "Node.js"
+    ],
+    "Languages": [
+      "JavaScript",
+      "Java",
+      "Kotlin",
+      "HTML",
+      "Bash"
+    ],
+    "Frontend": [
+      "React.js",
+      "Tailwind CSS",
+      "Bootstrap",
+      "Responsive design",
+      "Vite",
+      "Axios"
+    ],
+    "Backend and data": [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "JWT",
+      "MVC",
+      "Prisma",
+      "MySQL",
+      "PostgreSQL"
+    ],
+    "Android and security": [
+      "Kotlin",
+      "Android SDK",
+      "Gradle",
+      "Argon2id",
+      "Jetpack Compose",
+      "Android Keystore",
+      "Android Autofill",
+      "AES-256-GCM",
+      "HKDF"
+    ],
+    "Tools and platforms": [
+      "Git",
+      "GitHub",
+      "Docker",
+      "Linux / Ubuntu",
+      "Vercel",
+      "VS Code",
+      "Railway",
+      "Cloudinary",
+      "Nodemailer",
+      "Netlify"
+    ]
+  },
+  "internship": [
+    "Express.js",
+    "React.js",
+    "Node.js",
+    "Tailwind CSS",
+    "Responsive design",
+    "Vite",
+    "Prisma",
+    "MySQL",
+    "Vercel",
+    "Railway",
+    "Cloudinary",
+    "Nodemailer"
+  ]
+}

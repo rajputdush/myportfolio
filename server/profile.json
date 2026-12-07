@@ -1,0 +1,74 @@
+{
+  "experience": [
+    {
+      "role": "Software Engineering Intern",
+      "company": "BM Digital Utilization LLP",
+      "dates": "JUN — SEP 2026",
+      "summary": "I moved the agency’s HTML and JavaScript marketing site to React and Vite. One shared layout powered 18 industry landing pages, which made it easier to maintain them together.",
+      "highlights": "CRM and content management | Built audit logs and server-side CAPTCHA validation with Node.js, Express, Prisma, and MySQL. Added related articles using tag and category fallbacks.\nEmail delivery | When SMTP ports were blocked on Railway, I routed outgoing mail through the Gmail API over HTTPS.\nDeployment and media | Integrated Cloudinary file storage, deployed the backend on Railway, and shipped the marketing frontend on Vercel.",
+      "skills": "Express.js, React.js, Node.js, Tailwind CSS, Responsive design, Vite, Prisma, MySQL, Vercel, Railway, Cloudinary, Nodemailer"
+    }
+  ],
+  "education": [
+    {
+      "title": "Bachelor of Computer Applications",
+      "institution": "Noida International University, Greater Noida",
+      "detail": "Aug 2022 – May 2025"
+    },
+    {
+      "title": "Senior Secondary (CBSE)",
+      "institution": "Modern Public School, Faridabad",
+      "detail": "2020"
+    },
+    {
+      "title": "Secondary (CBSE)",
+      "institution": "Modern Public School, Faridabad",
+      "detail": "2018"
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Artificial Intelligence",
+      "institution": "Samsung Innovation Campus",
+      "detail": "AI concepts and applications"
+    },
+    {
+      "title": "Microsoft Excel",
+      "institution": "Online course",
+      "detail": "Data management and analysis"
+    }
+  ],
+  "skills": [
+    {
+      "group": "Core stack (MERN)",
+      "items": "MongoDB, Express.js, React.js, Node.js"
+    },
+    {
+      "group": "Languages",
+      "items": "JavaScript, Java, Kotlin, HTML, Bash"
+    },
+    {
+      "group": "Frontend",
+      "items": "React.js, Tailwind CSS, Bootstrap, Responsive design, Vite, Axios"
+    },
+    {
+      "group": "Backend and data",
+      "items": "Node.js, Express.js, REST APIs, JWT, MVC, Prisma, MySQL, PostgreSQL"
+    },
+    {
+      "group": "Android and security",
+      "items": "Kotlin, Android SDK, Gradle, Argon2id, Jetpack Compose, Android Keystore, Android Autofill, AES-256-GCM, HKDF"
+    },
+    {
+      "group": "Tools and platforms",
+      "items": "Git, GitHub, Docker, Linux / Ubuntu, Vercel, VS Code, Railway, Cloudinary, Nodemailer, Netlify"
+    },
+    {
+      "group": "Additional technologies",
+      "items": "TypeScript, Zod"
+    }
+  ],
+  "resume": {
+    "name": "Dushyant-Kumar-Resume.docx"
+  }
+}
