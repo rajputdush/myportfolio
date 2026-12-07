@@ -7,10 +7,14 @@
       "includeFiles": "{frontend,admin,server}/**/*"
     }
   },
-  "rewrites": [
-    {
-      "source": "/:route*",
-      "destination": "/api/portfolio?route=:route*"
-    }
-  ]
+ "rewrites": [
+  {
+    "source": "/",
+    "destination": "/api/portfolio"
+  },
+  {
+    "source": "/:route*",
+    "destination": "/api/portfolio?route=:route*"
+  }
+]
 }
